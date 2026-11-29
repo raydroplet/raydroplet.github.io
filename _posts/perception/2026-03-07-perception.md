@@ -2,6 +2,7 @@
 layout: post
 title: "Designing a Perception Engine"
 date: 2026-03-07
+image: assets/posts/abm/rain_world.webp
 redirect_from:
   - /perception/
 ---
