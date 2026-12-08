@@ -1,0 +1,38 @@
+<div class="giscus"></div>
+<script>
+  (function () {
+    const giscusTheme = () =>
+      document.body.getAttribute("data-theme") === "dark" ? "dark" : "light";
+
+    /* Load giscus in the theme the page is currently using. */
+    const s = document.createElement("script");
+    s.src = "https://giscus.app/client.js";
+    s.async = true;
+    s.crossOrigin = "anonymous";
+    Object.entries({
+      repo: "raydroplet/raydroplet.github.io",
+      repoId: "R_kgDORfaIXA",
+      category: "Announcements",
+      categoryId: "DIC_kwDORfaIXM4DM7X-",
+      mapping: "og:title",
+      strict: "0",
+      reactionsEnabled: "1",
+      emitMetadata: "0",
+      inputPosition: "top",
+      theme: giscusTheme(),
+      lang: "en",
+      loading: "lazy",
+    }).forEach(([k, v]) => (s.dataset[k] = v));
+    document.currentScript.after(s);
+
+    /* Follow the klise light/dark toggle (and OS changes) after load. */
+    new MutationObserver(() => {
+      const frame = document.querySelector("iframe.giscus-frame");
+      if (!frame) return;
+      frame.contentWindow.postMessage(
+        { giscus: { setConfig: { theme: giscusTheme() } } },
+        "https://giscus.app"
+      );
+    }).observe(document.body, { attributes: true, attributeFilter: ["data-theme"] });
+  })();
+</script>
