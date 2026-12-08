@@ -68,7 +68,7 @@ Given this scenario, how do we represent all those shapes and behaviors in code?
 
 The simplest approach is to create a signal struct, and throw everything into a massive list. At each scan, the entities which care about their surroundings check every other to see if there's any intersection between their shapes, in order to decide if it's a relevant interaction or not.
 
-This, however, does not scale well as the simulation grows. Since as the number of entities increases, the required checks rise exponentially. Instead, we need some sort of spatial partitioning, so that there's only a need to query the signals in close proximity.
+This, however, does not scale well as the simulation grows. Since as the number of entities increases, the required checks rise quadratically. Instead, we need some sort of spatial partitioning, so that there's only a need to query the signals in close proximity.
 
 ### The Sparse Grid
 

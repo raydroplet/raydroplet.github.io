@@ -1,42 +1,25 @@
 # Site settings
-title: Ray Droplet # site title
-description: >- # site description
+title: Ray Droplet
+description: >-
   small personal blog for myself.
-lang: en-US # default lang
-timezone: America/Sao_Paulo # set your timezone
-image: assets/img/ogp.png # This image used for Open Graph more info https://ogp.me/
-repo: https://github.com/piharpi/jekyll-klise # site repo [optional]
+lang: en-US
+timezone: America/Sao_Paulo
+image: assets/img/ogp.png # default Open Graph image
 mode: dark # default theme "dark" | "light"
 
 # Profile settings
 author:
-  name: Ray Droplet # author name
-  bio: >- # tell to the world
+  name: Ray Droplet
+  bio: >-
     Software Engineer | <a href="https://github.com/raydroplet/" target="_blank" rel="noopener">github</a>
-  username: raydroplet # general username
-  github: raydroplet # github username
-  # twitter: twitter_username # twitter username
-  # facebook: facebook_username # facebook username
-  email: raydroplet@duck.com # email adress
-  avatar: /assets/img/avatar.jpg # change with your own avatar
+  username: raydroplet
+  github: raydroplet
+  email: raydroplet@duck.com
+  avatar: /assets/img/avatar.jpg
 
 # URL settings
-url: "https://raydroplet.dev" #
-baseurl:
+url: "https://raydroplet.dev"
 permalink: /log/:title/
-google_analytics: # leave it blank if not wish
-fb_appid:
-
-# Collection setting
-collections:
-  posts:
-    output: true
-
-# Markdown settings
-markdown: kramdown
-highlighter: rouge
-kramdown:
-  syntax_highlighter: rouge
 
 # Default front matter
 defaults:
@@ -61,29 +44,16 @@ jekyll_compose:
 number_of_posts: 5
 
 # Build settings
-# theme: klise
+theme: klise
 sass:
   style: compressed
 
-include:
-  - _redirects
-  - .htaccess
-
 exclude:
-  - CNAME
-  - Gemfile
-  - Gemfile.lock
-  - LICENSE
-  - CHANGELOG.md
   - README.md
-  - node_modules
-  - CODE_OF_CONDUCT.md
-  - CONTRIBUTING.md
-  - lighthouse.png
-  - klise-*.gem
-  - klise.gemspec
+  - flake.nix
+  - flake.lock
+  - etc
 
-# Plugins
 plugins:
   - jekyll-feed
   - jekyll-sitemap
