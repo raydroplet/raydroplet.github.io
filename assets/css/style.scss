@@ -1,4 +1,90 @@
 ---
 ---
 
-@import "main";
+// Copy of the klise theme's main.scss (klise 1.1.0) so its colour
+// variables can be changed: the theme does not mark them !default.
+
+// Fonts preferences
+$sans-family: Roboto, sans-serif;
+$mono-family: Consolas, monospace;
+$base-font-size: 16px;
+$medium-font-size: $base-font-size * 0.938;
+$small-font-size: $base-font-size * 0.875;
+$base-line-height: 1.85;
+
+// Font weight
+// $light-weight: 300; // uncomment if necessary
+$normal-weight: 400;
+$bold-weight: 700;
+// $black-weight: 900; // uncomment if necessary
+
+//Light Colors
+$text-base-color: #434648;
+$text-link-blue: #003fff;
+$text-link-blue-active: #0036c7;
+
+$black: #0d122b;
+$light: #e2e4e8; // klise: #ececec
+$smoke: #d2c7c7;
+$gray: #6b7886;
+$white: #f4f5f7; // klise: #fff
+
+// Dark Colors
+$dark-text-base-color: #c7bebe;
+$dark-text-link-blue: #ff5277;
+$dark-text-link-blue-active: #ff2957;
+
+$dark-black: #0f1013; // klise: #131418
+$dark-white: #eaeaea;
+$dark-light: #16181e; // klise: #1b1d25
+$dark-smoke: #4a4d56;
+$dark-gray: #767f87;
+
+// Width of the content area
+$wide-size: 890px;
+$narrow-size: 720px;
+
+// Padding unit
+$spacing-full: 30px;
+$spacing-half: $spacing-full / 2;
+
+// State of devices
+$on-mobile: 768px;
+$on-tablet: 769px;
+$on-desktop: 1024px;
+$on-widescreen: 1152px;
+
+@mixin media-query($device) {
+  @media screen and (max-width: $device) {
+    @content;
+  }
+}
+
+@mixin relative-font-size($ratio) {
+  font-size: $base-font-size * $ratio;
+}
+
+// Import sass files
+@import "klise/fonts", "klise/base", "klise/layout", "klise/post",
+  "klise/miscellaneous", "klise/syntax", "klise/dark";
+
+// Match the canvas (seen when overscrolling) to the site theme on <body>,
+// not the OS preference the theme uses for <html>.
+html:has(> body[data-theme="dark"]) {
+  background-color: $dark-black;
+}
+
+html:has(> body:not([data-theme="dark"])) {
+  background-color: $white;
+}
+
+// Code blocks use a fixed #1a1b21 in the theme; match the raised surface in dark mode.
+body[data-theme="dark"] pre {
+  background-color: $dark-light;
+}
+
+// Inline code uses a fixed #f6f6f6 in the theme, which vanishes on the
+// off-white background; give it the light border shade instead.
+body:not([data-theme="dark"]) code.highlighter-rouge {
+  background-color: $light;
+}
