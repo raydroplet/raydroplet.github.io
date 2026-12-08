@@ -96,3 +96,22 @@ video.framed {
   border: 1px solid rgba(128, 128, 128, 0.3);
   border-radius: 8px;
 }
+
+// Desktop navbar: page links on the left, RSS on the far right.
+// (Below $on-tablet the theme's hamburger menu takes over.)
+@media screen and (min-width: $on-tablet) {
+  .menu .trigger {
+    float: none;
+    position: relative;
+    text-align: left;
+  }
+
+  .menu .menu-link.rss {
+    position: absolute;
+    right: 0;
+    top: 50%;
+    bottom: auto;
+    transform: translateY(-50%);
+    line-height: 0;
+  }
+}

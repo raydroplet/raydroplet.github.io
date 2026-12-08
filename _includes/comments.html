@@ -3,7 +3,9 @@
 <script>
   (function () {
     const giscusTheme = () =>
-      document.body.getAttribute("data-theme") === "dark" ? "dark" : "light";
+      document.body.getAttribute("data-theme") === "dark"
+        ? "noborder_gray"
+        : "light";
 
     /* Load giscus in the theme the page is currently using. */
     const s = document.createElement("script");
