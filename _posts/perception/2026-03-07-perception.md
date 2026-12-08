@@ -48,7 +48,7 @@ If we wish for smarter entities, we need a way to represent the world, and some 
 
 ### A Simple Model
 
-<video autoplay loop muted playsinline width="100%" style="border-radius: 8px;">
+<video class="framed" autoplay loop muted playsinline width="100%" style="border-radius: 8px;">
   <source src="{{ 'assets/posts/abm/motion/wolf_chase.mp4' | relative_url }}" type="video/mp4">
   Your browser does not support the video tag.
 </video>
@@ -61,7 +61,7 @@ Given this scenario, how do we represent all those shapes and behaviors in code?
 
 ### The Naive Approach
 
-<video autoplay loop muted playsinline width="100%" style="border-radius: 8px;">
+<video class="framed" autoplay loop muted playsinline width="100%" style="border-radius: 8px;">
   <source src="{{ 'assets/posts/abm/motion/naive_list.mp4' | relative_url }}" type="video/mp4">
   Your browser does not support the video tag.
 </video>
@@ -72,7 +72,7 @@ This, however, does not scale well as the simulation grows. Since as the number 
 
 ### The Sparse Grid
 
-<video autoplay loop muted playsinline width="100%" style="border-radius: 8px;">
+<video class="framed" autoplay loop muted playsinline width="100%" style="border-radius: 8px;">
   <source src="{{ 'assets/posts/abm/motion/sparse_grid.mp4' | relative_url }}" type="video/mp4">
   Your browser does not support the video tag.
 </video>
@@ -85,7 +85,7 @@ This solves the previous scaling issue, but it introduces another problem. Since
 
 ### The Multi Level Grid
 
-<video autoplay loop muted playsinline width="100%" style="border-radius: 8px;">
+<video class="framed" autoplay loop muted playsinline width="100%" style="border-radius: 8px;">
   <source src="{{ 'assets/posts/abm/motion/multi_grid.mp4' | relative_url }}" type="video/mp4">
   Your browser does not support the video tag.
 </video>
@@ -96,7 +96,7 @@ The result is essentially being able to stack multiple grids on top of each othe
 
 ### Bells and Whistles
 
-<video autoplay loop muted playsinline width="100%" style="border-radius: 8px;">
+<video class="framed" autoplay loop muted playsinline width="100%" style="border-radius: 8px;">
   <source src="{{ 'assets/posts/abm/motion/ecs.mp4' | relative_url }}" type="video/mp4">
   Your browser does not support the video tag.
 </video>
@@ -109,7 +109,7 @@ Finally, the last thing we'll be needing is rendering. We add yet another functi
 
 ### A More Realistic Perception
 
-<video autoplay loop muted playsinline width="100%" style="border-radius: 8px;">
+<video class="framed" autoplay loop muted playsinline width="100%" style="border-radius: 8px;">
   <source src="{{ 'assets/posts/abm/motion/occlusion.mp4' | relative_url }}" type="video/mp4">
   Your browser does not support the video tag.
 </video>

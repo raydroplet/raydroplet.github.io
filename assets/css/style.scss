@@ -88,3 +88,11 @@ body[data-theme="dark"] pre {
 body:not([data-theme="dark"]) code.highlighter-rouge {
   background-color: $light;
 }
+
+// Thin frame for images and videos whose own background differs from the page.
+// Semi-transparent gray, so it works in both themes.
+img.framed,
+video.framed {
+  border: 1px solid rgba(128, 128, 128, 0.3);
+  border-radius: 8px;
+}
